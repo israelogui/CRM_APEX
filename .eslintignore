@@ -1,0 +1,26 @@
+# AIOS Framework
+.aios-core/
+
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Testing coverage
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Others
+*.config.js
+*.config.ts
+!vitest.config.ts
+!tailwind.config.ts
+!playwright.config.ts
